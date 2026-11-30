@@ -72,4 +72,4 @@ La marca, el logotipo oficial y los diseños presentados en este portafolio son 
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=PaltaWeb&theme=dracula&hide_border=FALSO&short_numbers=FALSO)](https://git.io/streak-stats)
 
-https://github-readme-stats.vercel.app/
+
