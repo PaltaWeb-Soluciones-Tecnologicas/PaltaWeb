@@ -26,7 +26,7 @@ export default function Team({ onSelectBarber }) {
                   <Photo
                     src={barber.image}
                     alt={barber.name}
-                    className="h-full w-full object-cover contrast-125 grayscale transition duration-500 group-hover:scale-105"
+                    className="h-full w-full object-cover object-[center_18%] contrast-125 grayscale transition duration-500 group-hover:scale-105"
                   />
                 </div>
                 <h3 className="text-[11px] font-bold tracking-[0.12em] text-ink uppercase transition group-hover:text-gold">

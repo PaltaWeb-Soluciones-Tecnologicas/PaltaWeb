@@ -74,10 +74,10 @@ export default function Header({ menuOpen, setMenuOpen }) {
           })}
         </nav>
 
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2 sm:gap-4">
           <a
             href={`tel:${contact.phoneTel}`}
-            className="whitespace-nowrap tracking-wider text-neutral-700 transition hover:text-gold"
+            className="text-[10px] whitespace-nowrap tracking-wider text-neutral-700 transition hover:text-gold sm:text-[11px]"
           >
             {contact.phoneDisplay}
           </a>

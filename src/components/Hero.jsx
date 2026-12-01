@@ -3,12 +3,12 @@ import Photo from './Photo.jsx'
 
 export default function Hero({ onBook }) {
   return (
-    <section className="relative flex h-[540px] w-full items-center justify-center overflow-hidden bg-neutral-900 text-center sm:h-[620px] lg:h-[680px]">
+    <section className="relative flex h-[min(88svh,920px)] min-h-[560px] w-full items-center justify-center overflow-hidden bg-neutral-900 text-center">
       <Photo
         src={heroImage.src}
         alt={heroImage.alt}
         eager
-        className="absolute inset-0 h-full w-full object-cover brightness-75 contrast-125 grayscale"
+        className="absolute inset-0 h-full w-full object-cover object-[center_18%] brightness-75 contrast-125 grayscale sm:object-[center_22%]"
       />
       <div className="absolute inset-0 bg-black/35" />
 
@@ -29,7 +29,7 @@ export default function Hero({ onBook }) {
           </svg>
         </div>
 
-        <h1 className="select-none font-script text-6xl leading-none text-white drop-shadow-md sm:text-7xl lg:text-8xl">
+        <h1 className="select-none font-script text-[clamp(3.25rem,11vw,6.5rem)] leading-none text-white drop-shadow-md">
           BarberShop
         </h1>
 

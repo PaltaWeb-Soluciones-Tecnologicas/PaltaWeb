@@ -26,11 +26,11 @@ export default function Gallery() {
 
   return (
     <section id="galeria" className="scroll-mt-16 bg-paper pt-4 pb-12">
-      <div className="h-[340px] w-full overflow-hidden bg-neutral-900 sm:h-[460px] lg:h-[540px]">
+      <div className="aspect-[4/3] w-full overflow-hidden bg-neutral-900 sm:aspect-[16/9] lg:aspect-[3/2]">
         <Photo
           src={current.src}
           alt={current.alt}
-          className={`h-full w-full object-cover contrast-125 grayscale transition-opacity duration-300 ${
+          className={`h-full w-full object-cover object-center contrast-125 grayscale transition-opacity duration-300 ${
             visible ? 'opacity-100' : 'opacity-40'
           }`}
         />
@@ -54,7 +54,7 @@ export default function Gallery() {
                 <Photo
                   src={item.thumb}
                   alt=""
-                  className="h-full w-full object-cover contrast-125 grayscale"
+                  className="h-full w-full object-cover object-center contrast-125 grayscale"
                 />
               </button>
             )
